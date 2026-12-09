@@ -36,8 +36,9 @@
 
 Some of my projects include:
 
-1. **Online Food Ordering System (C++)** – Object-Oriented Programming based project for my first semester.
-2. **Rock Paper Scissors Game (Java GUI)** – A graphical project to practice Java GUI development.
+1. **HemaPulse**
+2. **Food Ordering System (Java, MySQL)** – A food ordering project built with Java and MySQL.
+3. **Rock Paper Scissors Game (Java GUI)** – A graphical project to practice Java GUI development.
 
 You can explore the repositories for more details on these projects.
 
