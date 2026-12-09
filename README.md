@@ -20,9 +20,14 @@
 ## 💻 Programming Languages
 
 <p align="left">
-  <a href="https://www.java.com/"><img src="https://skillicons.dev/icons?i=java" alt="Java" height="55"/></a>
-  <a href="https://isocpp.org/"><img src="https://skillicons.dev/icons?i=cpp" alt="C++" height="55"/></a>
-  <a href="https://www.mysql.com/"><img src="https://skillicons.dev/icons?i=mysql" alt="SQL" height="55"/></a>
+  <table>
+    <tr>
+      <td align="center"><a href="https://www.java.com/"><img src="https://skillicons.dev/icons?i=java" alt="Java" height="55"/><br/>Java</a></td>
+      <td align="center"><a href="https://isocpp.org/"><img src="https://skillicons.dev/icons?i=cpp" alt="C++" height="55"/><br/>C++</a></td>
+      <td align="center"><a href="https://www.mysql.com/"><img src="https://skillicons.dev/icons?i=mysql" alt="SQL" height="55"/><br/>SQL</a></td>
+      <td align="center"><a href="https://www.python.org/"><img src="https://skillicons.dev/icons?i=python" alt="Python" height="55"/><br/>Python</a></td>
+    </tr>
+  </table>
 </p>
 
 ---
