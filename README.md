@@ -36,8 +36,8 @@
 
 Some of my projects include:
 
-1. **HemaPulse**
-2. **Food Ordering System (Java, MySQL)** – A food ordering project built with Java and MySQL.
+1. **HemaPulse** – A smart blood emergency coordination platform that connects requesters, eligible donors, and hospitals, supporting donor matching, notifications, and donation scheduling.
+2. **Food Ordering System (Java, MySQL)** – An interactive Java-based project for ordering food online from multiple food points and restaurants in Tando Adam.
 3. **Rock Paper Scissors Game (Java GUI)** – A graphical project to practice Java GUI development.
 
 You can explore the repositories for more details on these projects.
